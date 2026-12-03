@@ -37,14 +37,52 @@ export function initNavigation() {
   mobile.addEventListener('change', event => { if (!event.matches) closeMenu(); });
 
   const sections = [...document.querySelectorAll('main section[id]')];
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      links.forEach(link => {
-        if (link.getAttribute('href') === `#${entry.target.id}`) link.setAttribute('aria-current', 'location');
-        else link.removeAttribute('aria-current');
-      });
-    }), { rootMargin: '-35% 0px -55% 0px' });
-    sections.forEach(section => observer.observe(section));
+  let scrollFrame = 0;
+  function updateActiveLink() {
+    scrollFrame = 0;
+    const marker = window.innerHeight * .35;
+    const active = sections.find(section => {
+      const rect = section.getBoundingClientRect();
+      return rect.top <= marker && rect.bottom > marker;
+    }) || sections.reduce((nearest, section) =>
+      Math.abs(section.getBoundingClientRect().top - marker) < Math.abs(nearest.getBoundingClientRect().top - marker) ? section : nearest
+    , sections[0]);
+    links.forEach(link => {
+      if (link.getAttribute('href') === `#${active.id}`) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
   }
+  function scheduleActiveLinkUpdate() {
+    if (!scrollFrame) scrollFrame = requestAnimationFrame(updateActiveLink);
+  }
+  window.addEventListener('scroll', scheduleActiveLinkUpdate, { passive: true });
+  window.addEventListener('resize', scheduleActiveLinkUpdate);
+  updateActiveLink();
+
+  function scrollToTarget(target, behavior) {
+    if (behavior === 'instant') window.scrollTo(0, target.getBoundingClientRect().top + window.scrollY);
+    else target.scrollIntoView({ behavior, block: 'start' });
+    scheduleActiveLinkUpdate();
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', event => {
+      const hash = link.getAttribute('href');
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (!target) return;
+      event.preventDefault();
+      if (mobile.matches && button.getAttribute('aria-expanded') === 'true') closeMenu();
+      if (window.location.hash !== hash) history.pushState(null, '', hash);
+      requestAnimationFrame(() => scrollToTarget(target, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'));
+    });
+  });
+  window.addEventListener('load', () => {
+    if (!window.location.hash) return;
+    const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (target) requestAnimationFrame(() => scrollToTarget(target, 'instant'));
+  }, { once: true });
+  window.addEventListener('popstate', () => {
+    if (!window.location.hash) return;
+    const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (target) scrollToTarget(target, window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth');
+  });
 }
