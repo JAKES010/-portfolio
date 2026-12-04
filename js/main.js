@@ -1,4 +1,4 @@
-import { technologies, projects, journey } from '../data/portfolio.js';
+﻿import { technologies, projects, journey } from '../data/portfolio.js';
 import { initNavigation } from './navigation.js';
 import { initInteractions } from './interactions.js';
 
@@ -11,14 +11,23 @@ technologyList.innerHTML = technologies.map(group => `
 
 const projectList = document.querySelector('#project-list');
 const projectEmpty = document.querySelector('#project-empty');
+const projectVisuals = {
+  orderdesk: '<div class="visual-flow visual-flow--marketplace"><span>NEARBY KITCHENS</span><i aria-hidden="true"></i><span>SERVER QUOTE</span><i aria-hidden="true"></i><span>ORDER TRACKING</span></div>',
+  heartanchor: '<div class="visual-network"><span>REQUEST</span><i aria-hidden="true"></i><span>DONOR</span><i aria-hidden="true"></i><span>VOLUNTEER</span></div>',
+  campusflow: '<div class="visual-queue"><span><i>01</i> PRIORITIZE</span><span><i>02</i> ASSIGN</span><span><i>03</i> TRACK STATUS</span><span><i>04</i> REPORT</span></div>',
+  goreloaded: '<div class="visual-transform"><span>TEXT</span><b aria-hidden="true">&rarr;</b><span>RULES</span><b aria-hidden="true">&rarr;</b><span>OUTPUT</span></div>'
+};
 if (projects.length) {
   projectEmpty.hidden = true;
   projectList.innerHTML = projects.filter(project => project.verified).map(project => `
-    <article class="project-card">
-      <div class="project-visual">${project.image ? `<img src="${escapeHTML(project.image)}" alt="${escapeHTML(project.imageAlt || project.title)}" loading="lazy" width="800" height="450">` : `<span class="visual-placeholder" aria-hidden="true">${escapeHTML(project.mark || '{ }')}</span>`}</div>
-      <div class="project-body"><div class="project-meta"><h3>${escapeHTML(project.title)}</h3><span class="project-status">${escapeHTML(project.status)}</span></div>
-      <p>${escapeHTML(project.description)}</p><div class="project-tags">${project.technologies.map(tech => `<span>${escapeHTML(tech)}</span>`).join('')}</div>
-      <div class="project-links">${project.repository ? `<a href="${safeURL(project.repository)}" target="_blank" rel="noopener noreferrer">Repository ↗</a>` : ''}${project.demo ? `<a href="${safeURL(project.demo)}" target="_blank" rel="noopener noreferrer">Live demo ↗</a>` : ''}</div></div>
+    <article class="project-card${project.featured ? ' project-card--featured' : ''}" aria-labelledby="project-title-${escapeHTML(project.id)}">
+      <div class="project-visual project-visual--${escapeHTML(project.visual)}" role="img" aria-label="${escapeHTML(project.visualAlt)}">
+        <span class="project-visual-label">CUSTOM PROJECT VISUAL</span>
+        <div class="project-visual-art" aria-hidden="true">${projectVisuals[project.visual] || ''}</div>
+      </div>
+      <div class="project-body"><div class="project-meta"><h3 id="project-title-${escapeHTML(project.id)}">${escapeHTML(project.title)}</h3><span class="project-status">${escapeHTML(project.status)}</span></div>
+      <p>${escapeHTML(project.description)}</p><p class="project-status-note">${escapeHTML(project.statusNote)}</p><div class="project-tags">${project.technologies.map(tech => `<span>${escapeHTML(tech)}</span>`).join('')}</div>
+      <div class="project-links">${project.repository ? `<a href="${safeURL(project.repository)}" target="_blank" rel="noopener noreferrer">GitHub repository <span aria-hidden="true">&#8599;</span></a>` : ''}${project.demo ? `<a href="${safeURL(project.demo)}" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">&#8599;</span></a>` : ''}</div></div>
     </article>`).join('');
   if (!projectList.innerHTML) projectEmpty.hidden = false;
 }
