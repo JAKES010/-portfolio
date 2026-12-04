@@ -82,5 +82,3 @@ export const projects = [
 
 // Add education, learning milestones, events or development experience when details are supplied.
 export const journey = [];
-
-export const canonicalUrl = 'https://example.com/'; // Replace when the production domain is known.

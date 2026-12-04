@@ -14,7 +14,13 @@ Then visit <http://localhost:8000>.
 
 ## Editing content
 
-Portfolio data lives in `data/portfolio.js`. Add projects only after confirming their repository, description, status and links. A project is rendered only when `verified: true`; its repository/demo links are optional. Journey entries are hidden until configured. Replace the `example.com` canonical URL, sitemap and robots sitemap URL when a production domain is chosen.
+Portfolio data lives in `data/portfolio.js`. Add projects only after confirming their repository, description, status and links. A project is rendered only when `verified: true`; its repository/demo links are optional. Journey entries are hidden until configured.
+
+## Before public launch
+
+The current canonical host is an intentional `example.com` placeholder. Once the production HTTPS domain is known, replace it in `index.html` (canonical link, `og:url`, and Person structured-data `url`), `robots.txt` (Sitemap URL), and `sitemap.xml` (page URL). Keep the same exact origin in every reference.
+
+No social preview image is configured yet. Add a publicly accessible preview image and its `og:image`/`twitter:image` metadata before expecting a large-image share card. The existing Twitter metadata uses a summary card without an image.
 
 Technology status labels are editable in the same file. The current entries reflect the supplied technology list and are marked as actively used or currently learning; adjust them to match current experience.
 
@@ -26,7 +32,7 @@ Push the repository to GitHub, then enable Pages in the repository settings and 
 
 ### Vercel
 
-Import the GitHub repository into Vercel. Select the static site preset (or “Other”), leave the build command empty, and set the output directory to `.`. Add the intended custom domain in project settings and update canonical and sitemap URLs.
+Import the GitHub repository into Vercel. Select the static site preset (or “Other”), leave the build command empty, and set the output directory to `.`. Add the intended custom domain in project settings, then update the canonical/structured-data URL, Open Graph URL, robots sitemap URL, and sitemap page URL to that exact HTTPS origin.
 
 ## Structure
 
