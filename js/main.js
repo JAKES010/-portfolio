@@ -22,9 +22,9 @@ if (projects.length) {
   projectEmpty.hidden = true;
   projectList.innerHTML = projects.filter(project => project.verified).map(project => `
     <article class="project-card${project.featured ? ' project-card--featured' : ''}" aria-labelledby="project-title-${escapeHTML(project.id)}">
-      <div class="project-visual project-visual--${escapeHTML(project.visual)}" role="img" aria-label="${escapeHTML(project.visualAlt)}">
-        <span class="project-visual-label">CUSTOM PROJECT VISUAL</span>
-        <div class="project-visual-art" aria-hidden="true">${projectVisuals[project.visual] || ''}</div>
+      <div class="project-visual project-visual--${escapeHTML(project.visual)}">
+        <span class="project-visual-label">${project.image ? 'APP SCREENSHOT' : 'CUSTOM PROJECT VISUAL'}</span>
+        ${project.image ? `<img class="project-visual-image" src="${escapeHTML(project.image)}" alt="${escapeHTML(project.visualAlt)}" loading="lazy" decoding="async">` : `<div class="project-visual-art" role="img" aria-label="${escapeHTML(project.visualAlt)}">${projectVisuals[project.visual] || ''}</div>`}
       </div>
       <div class="project-body"><div class="project-meta"><h3 id="project-title-${escapeHTML(project.id)}">${escapeHTML(project.title)}</h3><span class="project-status">${escapeHTML(project.status)}</span></div>
       <p>${escapeHTML(project.description)}</p>${project.highlights?.length ? `<ul class="project-highlights">${project.highlights.map(highlight => `<li>${escapeHTML(highlight)}</li>`).join('')}</ul>` : ''}<p class="project-status-note">${escapeHTML(project.statusNote)}</p><div class="project-tags">${project.technologies.map(tech => `<span>${escapeHTML(tech)}</span>`).join('')}</div>

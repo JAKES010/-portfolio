@@ -13,7 +13,8 @@ export const projects = [
     title: 'WhatsApp Marketplace',
     featured: true,
     visual: 'marketmate',
-    visualAlt: 'Custom diagram connecting personal and business messaging to marketplace discovery, AI-assisted ordering, and a simulated wallet.',
+    image: 'assets/images/projects/whatsapp-marketplace.jpg',
+    visualAlt: 'Screenshot of WhatsApp Marketplace showing seller storefronts and a multi-category product marketplace.',
     description: 'An independent WhatsApp-inspired messaging and marketplace application that brings personal conversations, business discovery, AI-assisted ordering and wallet-based transactions into one integrated experience.',
     highlights: [
       'Personal and business messaging',
