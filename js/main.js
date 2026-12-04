@@ -23,7 +23,7 @@ if (projects.length) {
   projectList.innerHTML = projects.filter(project => project.verified).map(project => `
     <article class="project-card${project.featured ? ' project-card--featured' : ''}" aria-labelledby="project-title-${escapeHTML(project.id)}">
       <div class="project-visual project-visual--${escapeHTML(project.visual)}">
-        <span class="project-visual-label">${project.image ? 'APP SCREENSHOT' : 'CUSTOM PROJECT VISUAL'}</span>
+        <span class="project-visual-label">${escapeHTML(project.imageLabel || (project.image ? 'PROJECT VISUAL' : 'CUSTOM PROJECT VISUAL'))}</span>
         ${project.image ? `<img class="project-visual-image" src="${escapeHTML(project.image)}" alt="${escapeHTML(project.visualAlt)}" loading="lazy" decoding="async">` : `<div class="project-visual-art" role="img" aria-label="${escapeHTML(project.visualAlt)}">${projectVisuals[project.visual] || ''}</div>`}
       </div>
       <div class="project-body"><div class="project-meta"><h3 id="project-title-${escapeHTML(project.id)}">${escapeHTML(project.title)}</h3><span class="project-status">${escapeHTML(project.status)}</span></div>
