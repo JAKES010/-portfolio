@@ -9,16 +9,25 @@ export const technologies = [
 // Verified against the public repositories. Update status/details as projects change.
 export const projects = [
   {
-    id: 'orderdesk',
-    title: 'OrderDesk',
+    id: 'whatsapp-marketplace',
+    title: 'WhatsApp Marketplace (OrderDesk)',
     featured: true,
-    visual: 'orderdesk',
-    visualAlt: 'Illustration of a local marketplace connecting food discovery, server-priced quotes, and order tracking.',
-    description: 'An AI-assisted local food marketplace connecting customers with vendors through meal suggestions, server-generated checkout quotes, order tracking, and customer-vendor messaging.',
-    status: 'Working demo',
-    statusNote: 'Wallet payments and deliveries are simulated.',
-    technologies: ['Next.js', 'TypeScript', 'React', 'SQLite', 'Anthropic API'],
-    repository: 'https://github.com/JAKES010/pocket_mall',
+    visual: 'marketmate',
+    visualAlt: 'Custom diagram connecting personal and business messaging to marketplace discovery, AI-assisted ordering, and a simulated wallet.',
+    description: 'An independent WhatsApp-inspired messaging and marketplace application that brings personal conversations, business discovery, AI-assisted ordering and wallet-based transactions into one integrated experience.',
+    highlights: [
+      'Personal and business messaging',
+      'Multi-category marketplace, seller onboarding and product publishing',
+      'AI-assisted product discovery and ordering',
+      'Editable carts with server-calculated checkout',
+      'Simulated wallet and username-based peer transfers',
+      'Order fulfilment and tracking',
+      'Prototype client-side encrypted messaging'
+    ],
+    status: 'Working prototype',
+    statusNote: 'In development. Funds and payments are simulated; real WhatsApp integration and full feature parity are not implemented. Some encryption security capabilities remain incomplete.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'SQLite', 'OpenPGP.js', 'Playwright'],
+    repository: 'https://github.com/Elaigwu-Ruth/-MarketMate-AI',
     verified: true
   },
   {
