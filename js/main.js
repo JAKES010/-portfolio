@@ -15,7 +15,8 @@ const projectVisuals = {
   marketmate: '<div class="visual-flow visual-flow--marketplace"><span>CHATS</span><i aria-hidden="true"></i><span>DISCOVERY</span><i aria-hidden="true"></i><span>AI ORDER</span><i aria-hidden="true"></i><span>WALLET + FULFILMENT</span></div>',
   heartanchor: '<div class="visual-network"><span>REQUEST</span><i aria-hidden="true"></i><span>DONOR</span><i aria-hidden="true"></i><span>VOLUNTEER</span></div>',
   campusflow: '<div class="visual-queue"><span><i>01</i> PRIORITIZE</span><span><i>02</i> ASSIGN</span><span><i>03</i> TRACK STATUS</span><span><i>04</i> REPORT</span></div>',
-  goreloaded: '<div class="visual-transform"><span>TEXT</span><b aria-hidden="true">&rarr;</b><span>RULES</span><b aria-hidden="true">&rarr;</b><span>OUTPUT</span></div>'
+  goreloaded: '<div class="visual-transform"><span>TEXT</span><b aria-hidden="true">&rarr;</b><span>RULES</span><b aria-hidden="true">&rarr;</b><span>OUTPUT</span></div>',
+  gigflow: '<div class="visual-gigflow"><span>GO + FIBER</span><span>SAMPLE GIGS &rarr; HTML</span><span>/health &rarr; JSON OK</span></div>'
 };
 if (projects.length) {
   projectEmpty.hidden = true;

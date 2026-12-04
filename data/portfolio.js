@@ -10,7 +10,7 @@ export const technologies = [
 export const projects = [
   {
     id: 'whatsapp-marketplace',
-    title: 'WhatsApp Marketplace (OrderDesk)',
+    title: 'WhatsApp Marketplace',
     featured: true,
     visual: 'marketmate',
     visualAlt: 'Custom diagram connecting personal and business messaging to marketplace discovery, AI-assisted ordering, and a simulated wallet.',
@@ -64,6 +64,18 @@ export const projects = [
     statusNote: 'Execution is unverified and repository documentation is incomplete.',
     technologies: ['Go', 'Regular expressions', 'File handling'],
     repository: 'https://github.com/JAKES010/go-reloaded',
+    verified: true
+  },
+  {
+    id: 'gigflow',
+    title: 'GigFlow',
+    visual: 'gigflow',
+    visualAlt: 'Custom diagram of a Go Fiber server rendering sample gig listings with an HTML template and providing a health-check endpoint.',
+    description: 'An early Go web prototype built with Fiber. It serves a gig-listing page from hard-coded sample data through HTML templates and exposes a health-check endpoint.',
+    status: 'Early prototype',
+    statusNote: 'Listings use sample data; the repository does not implement bidding or hiring workflows.',
+    technologies: ['Go', 'Fiber', 'Go HTML Templates', 'Tailwind CSS', 'JavaScript'],
+    repository: 'https://github.com/JAKES010/GIGFLOW',
     verified: true
   }
 ];
