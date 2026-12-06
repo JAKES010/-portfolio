@@ -34,6 +34,26 @@ export const projects = [
     verified: true
   },
   {
+    id: 'orderdesk',
+    title: 'OrderDesk',
+    visual: 'orderdesk',
+    imageLabel: 'MARKETPLACE FLOW',
+    visualAlt: 'Illustrative OrderDesk flow from food discovery to a server-priced quote, simulated payment and order fulfilment.',
+    description: 'An AI-assisted fast-food marketplace demo for Otukpo. Customers discover vendors, get meal suggestions, review server-priced checkout quotes, pay with demo wallet funds, track orders and message vendors.',
+    highlights: [
+      'Vendor onboarding, storefronts, menus and delivery zones',
+      'AI-assisted meal discovery with a local fallback',
+      'Server-issued quotes with price revalidation',
+      'Demo wallet ledger, order tracking and customer-vendor messaging'
+    ],
+    status: 'Working demo',
+    statusNote: 'Demo data only: payments, payouts and food deliveries are simulated. Built for a single-process demo, not horizontal scale.',
+    technologies: ['Next.js', 'React', 'TypeScript', 'SQLite', 'Anthropic API'],
+    repository: 'https://github.com/JAKES010/pocket_mall',
+    demo: 'https://pocket-mall.fly.dev/',
+    verified: true
+  },
+  {
     id: 'heartanchor',
     title: 'HeartAnchor',
     visual: 'heartanchor',
