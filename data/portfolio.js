@@ -37,8 +37,9 @@ export const projects = [
     id: 'orderdesk',
     title: 'OrderDesk',
     visual: 'orderdesk',
-    imageLabel: 'MARKETPLACE FLOW',
-    visualAlt: 'Illustrative OrderDesk flow from food discovery to a server-priced quote, simulated payment and order fulfilment.',
+    image: 'assets/images/projects/orderdesk.svg',
+    imageLabel: 'SOURCE-BASED UI RENDER',
+    visualAlt: 'Code-based rendering of the OrderDesk marketplace homepage, with its Otukpo food discovery hero and illustrated dish cards.',
     description: 'An AI-assisted fast-food marketplace demo for Otukpo. Customers discover vendors, get meal suggestions, review server-priced checkout quotes, pay with demo wallet funds, track orders and message vendors.',
     highlights: [
       'Vendor onboarding, storefronts, menus and delivery zones',

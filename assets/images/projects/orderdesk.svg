@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">OrderDesk marketplace homepage visual</title>
+  <desc id="desc">A source-based recreation of the OrderDesk homepage: warm cream navigation, a deep green Otukpo food marketplace hero, and illustrated food cards.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf9"/><stop offset="1" stop-color="#fbf5ec"/></linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#112b25"/><stop offset=".58" stop-color="#19382f"/><stop offset="1" stop-color="#294632"/></linearGradient>
+    <linearGradient id="rice-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9d4"/><stop offset="1" stop-color="#ffc99c"/></linearGradient>
+    <linearGradient id="suya-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0dc"/><stop offset="1" stop-color="#f8b98a"/></linearGradient>
+    <linearGradient id="burger-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2da"/><stop offset="1" stop-color="#ffcf9c"/></linearGradient>
+    <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="#fff" opacity=".12"/><circle cx="10" cy="9" r=".6" fill="#fff" opacity=".08"/></pattern>
+    <clipPath id="hero-clip" clipPathUnits="userSpaceOnUse"><rect x="24" y="88" width="1152" height="560" rx="30"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#paper)"/>
+
+  <!-- Header recreated from the responsive site header and Logo component. -->
+  <path d="M0 67.5H1200" stroke="#e8ddd0"/>
+  <rect x="26" y="14" width="39" height="39" rx="12" fill="#cf4612"/>
+  <path d="M35 32h21a10.5 10.5 0 0 1-21 0Zm5-4c0-2 1.6-3.4 3.3-3.4m3.3 3.4c0-2.6 1.9-4.6 4-4.6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="75" y="33" fill="#241b16" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700">OrderDesk</text>
+  <text x="76" y="48" fill="#a63610" font-family="Inter,Arial,sans-serif" font-size="8" font-weight="800" letter-spacing="1.8">OTUKPO</text>
+  <text x="175" y="42" fill="#241b16" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Explore</text>
+  <text x="905" y="41" fill="#73655b" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">Sign in</text>
+  <rect x="963" y="19" width="148" height="34" rx="17" fill="#cf4612"/>
+  <text x="1037" y="40" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">Create account</text>
+
+  <!-- The source's forest-green marketplace hero and real heading/copy. -->
+  <rect x="24" y="88" width="1152" height="560" rx="30" fill="url(#hero)"/>
+  <g clip-path="url(#hero-clip)">
+    <rect x="24" y="88" width="1152" height="560" fill="url(#grain)"/>
+    <ellipse cx="1010" cy="295" rx="320" ry="245" fill="#36594a" opacity=".3"/>
+    <text x="66" y="147" fill="#d5f080" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="800" letter-spacing="1.7">●  OTUKPO, BENUE · MADE FOR YOUR NEIGHBOURHOOD</text>
+    <text x="65" y="225" fill="#fffaf0" font-family="Georgia,serif" font-size="58" font-weight="600" letter-spacing="-2.8">Good food finds</text>
+    <text x="65" y="289" fill="#fffaf0" font-family="Georgia,serif" font-size="58" font-weight="600" letter-spacing="-2.8"><tspan fill="#d5f080" font-style="italic">its way</tspan><tspan> to you.</tspan></text>
+    <text x="68" y="330" fill="#ffffffb8" font-family="Inter,Arial,sans-serif" font-size="15">Find the kitchen you're craving. Choose your meal.</text>
+    <text x="68" y="353" fill="#ffffffb8" font-family="Inter,Arial,sans-serif" font-size="15">We'll make ordering feel easy.</text>
+    <rect x="66" y="382" width="196" height="43" rx="22" fill="#d5f080"/>
+    <text x="164" y="409" fill="#203326" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="750" text-anchor="middle">Explore local kitchens  ↗</text>
+    <rect x="273" y="382" width="178" height="43" rx="22" fill="#ffffff0a" stroke="#ffffff45"/>
+    <text x="362" y="409" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">Open your storefront</text>
+
+    <path d="M65 454H545" stroke="#ffffff29"/>
+    <text x="68" y="480" fill="#d5f080" font-family="Georgia,serif" font-size="24">✳</text>
+    <text x="102" y="472" fill="#fffaf0" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700">Independent kitchens.</text>
+    <text x="102" y="491" fill="#ffffff9c" font-family="Inter,Arial,sans-serif" font-size="11">One easy place to order.</text>
+    <text x="68" y="560" fill="#ffffff70" font-family="Inter,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.5">LOCAL FLAVOUR, A LITTLE CLOSER</text>
+
+    <!-- Orbit and food-card collage follow the source hero composition. -->
+    <ellipse cx="925" cy="340" rx="210" ry="205" fill="none" stroke="#ffffff1d"/>
+    <ellipse cx="925" cy="340" rx="158" ry="154" fill="none" stroke="#d5f08040" stroke-dasharray="3 7" transform="rotate(-18 925 340)"/>
+
+    <g transform="rotate(4 918 318)">
+      <rect x="802" y="172" width="236" height="319" rx="20" fill="#0b1e1970"/>
+      <rect x="794" y="164" width="236" height="319" rx="20" fill="#fffaf0" stroke="#ffffff80"/>
+      <svg x="807" y="177" width="210" height="158" viewBox="0 0 320 240">
+        <rect width="320" height="240" rx="24" fill="url(#rice-bg)"/><circle cx="58" cy="46" r="7" fill="#fff" opacity=".45"/><circle cx="266" cy="62" r="4" fill="#fff" opacity=".5"/>
+        <ellipse cx="160" cy="196" rx="108" ry="16" fill="#a95b25" opacity=".16"/><path d="M66 128h188c0 48-42 76-94 76s-94-28-94-76Z" fill="#fdf7ec" stroke="#e4d1b7" stroke-width="4"/><ellipse cx="160" cy="128" rx="94" ry="25" fill="#fffdf8"/>
+        <g fill="#f6e2a8"><ellipse cx="120" cy="118" rx="12" ry="5" transform="rotate(-12 120 118)"/><ellipse cx="146" cy="124" rx="12" ry="5" transform="rotate(8 146 124)"/><ellipse cx="174" cy="116" rx="12" ry="5" transform="rotate(-5 174 116)"/><ellipse cx="198" cy="124" rx="11" ry="5" transform="rotate(12 198 124)"/><ellipse cx="132" cy="134" rx="10" ry="4" transform="rotate(5 132 134)"/><ellipse cx="186" cy="134" rx="10" ry="4" transform="rotate(-8 186 134)"/></g>
+        <path d="M186 96c22-13 45 2 43 24-2 18-16 30-32 33-10 2-19-4-22-13-4-12 1-35 11-44Z" fill="#b4561f"/><path d="M194 104c12-7 25 0 24 13-1 11-10 19-20 21-6 1-11-3-13-9-2-8 2-20 9-25Z" fill="#d27532"/><path d="M188 148c-2 10-8 15-14 17" stroke="#f4e6d2" stroke-width="9" stroke-linecap="round"/><circle cx="172" cy="166" r="6" fill="#f4e6d2"/>
+        <g fill="#4f8a43"><ellipse cx="96" cy="132" rx="12" ry="6" transform="rotate(18 96 132)"/><ellipse cx="112" cy="126" rx="10" ry="5" transform="rotate(-18 112 126)"/></g>
+      </svg>
+      <text x="812" y="365" fill="#8b806d" font-family="Inter,Arial,sans-serif" font-size="8" font-weight="800" letter-spacing="1.2">THE COMFORT PICK</text>
+      <text x="812" y="391" fill="#241b16" font-family="Georgia,serif" font-size="20" font-weight="600">Rice &amp; chicken</text>
+      <rect x="812" y="414" width="200" height="1" fill="#e8ddd0"/>
+      <text x="812" y="447" fill="#a63610" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="800" letter-spacing="1">MADE FOR YOUR NEIGHBOURHOOD</text>
+    </g>
+
+    <g transform="rotate(-8 741 424)">
+      <rect x="676" y="348" width="154" height="173" rx="17" fill="#0b1e1970"/>
+      <rect x="670" y="342" width="154" height="173" rx="17" fill="#fffaf0" stroke="#ffffff80"/>
+      <svg x="677" y="349" width="140" height="105" viewBox="0 0 320 240">
+        <rect width="320" height="240" rx="24" fill="url(#suya-bg)"/><ellipse cx="160" cy="198" rx="102" ry="15" fill="#a95225" opacity=".18"/>
+        <g transform="rotate(-14 160 130)"><rect x="52" y="124" width="216" height="7" rx="3.5" fill="#c9a06b"/><rect x="72" y="100" width="34" height="34" rx="8" fill="#a4481c"/><rect x="116" y="100" width="34" height="34" rx="8" fill="#bd5a24"/><rect x="160" y="100" width="34" height="34" rx="8" fill="#a4481c"/><rect x="204" y="100" width="34" height="34" rx="8" fill="#bd5a24"/><g fill="#f2c94c"><circle cx="100" cy="124" r="3"/><circle cx="146" cy="108" r="3"/><circle cx="190" cy="126" r="3"/><circle cx="236" cy="110" r="3"/></g></g>
+        <g fill="#4f8a43"><ellipse cx="232" cy="164" rx="14" ry="6" transform="rotate(-20 232 164)"/><ellipse cx="248" cy="178" rx="11" ry="5" transform="rotate(14 248 178)"/></g><circle cx="238" cy="150" r="6" fill="#ef7d3a"/>
+      </svg>
+      <text x="682" y="473" fill="#8b806d" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="800" letter-spacing=".8">FIRE &amp; FLAVOUR</text>
+      <text x="682" y="495" fill="#241b16" font-family="Georgia,serif" font-size="17" font-weight="600">Evening suya</text>
+    </g>
+
+    <g transform="rotate(7 1084 443)">
+      <rect x="1011" y="385" width="150" height="168" rx="16" fill="#0b1e1970"/>
+      <rect x="1005" y="379" width="150" height="168" rx="16" fill="#fffaf0" stroke="#ffffff80"/>
+      <svg x="1014" y="388" width="132" height="99" viewBox="0 0 320 240">
+        <rect width="320" height="240" rx="24" fill="url(#burger-bg)"/><ellipse cx="160" cy="198" rx="104" ry="15" fill="#a95b25" opacity=".16"/><path d="M80 108c0-34 36-52 80-52s80 18 80 52H80Z" fill="#e8a95c"/><g fill="#fff4dd" opacity=".8"><ellipse cx="118" cy="88" rx="4" ry="2.5"/><ellipse cx="154" cy="76" rx="4" ry="2.5"/><ellipse cx="192" cy="88" rx="4" ry="2.5"/><ellipse cx="222" cy="98" rx="4" ry="2.5"/></g><path d="M78 108h164c8 0 12 6 10 13l-4 9H72l-4-9c-2-7 2-13 10-13Z" fill="#5f9c46"/><path d="M72 146h176c6 0 10 4 10 10s-4 12-10 12H72c-6 0-10-6-10-12s4-10 10-10Z" fill="#8b4a26"/><path d="M84 168h152c4 0 6 3 5 7l-2 8c-1 4-4 6-8 6H89c-4 0-7-2-8-6l-2-8c-1-4 1-7 5-7Z" fill="#f7d95c"/><path d="M80 184c0-6 8-8 80-8s80 2 80 8c0 12-32 18-80 18s-80-6-80-18Z" fill="#e8a95c"/>
+      </svg>
+      <text x="1018" y="507" fill="#8b806d" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="800" letter-spacing=".65">THE CROWD FAVOURITE</text>
+      <text x="1018" y="529" fill="#241b16" font-family="Georgia,serif" font-size="16" font-weight="600">Campus burger</text>
+    </g>
+
+    <g transform="rotate(-3 1060 149)"><rect x="1007" y="116" width="150" height="58" rx="14" fill="#25483bcc" stroke="#ffffff30"/><text x="1021" y="144" fill="#d5f080" font-family="Georgia,serif" font-size="22">✳</text><text x="1050" y="140" fill="#fffaf0" font-family="Georgia,serif" font-size="13" font-weight="700">A good day</text><text x="1050" y="157" fill="#ffffffa0" font-family="Inter,Arial,sans-serif" font-size="9">starts with good food</text></g>
+    <g transform="rotate(12 1110 323)"><circle cx="1110" cy="323" r="43" fill="#19382f" stroke="#d5f08090"/><text x="1110" y="315" fill="#d5f080" font-family="Inter,Arial,sans-serif" font-size="7" font-weight="800" letter-spacing="1" text-anchor="middle">GOOD FOOD</text><text x="1110" y="338" fill="#d5f080" font-family="Georgia,serif" font-size="23" text-anchor="middle">✳</text><text x="1110" y="352" fill="#d5f080" font-family="Inter,Arial,sans-serif" font-size="6" font-weight="800" letter-spacing="1" text-anchor="middle">GOOD MOOD</text></g>
+    <text x="1118" y="616" fill="#ffffff70" font-family="Inter,Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1.5" text-anchor="end">01 — MADE IN OTUKPO</text>
+  </g>
+</svg>

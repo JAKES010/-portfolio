@@ -13,7 +13,6 @@ const projectList = document.querySelector('#project-list');
 const projectEmpty = document.querySelector('#project-empty');
 const projectVisuals = {
   marketmate: '<div class="visual-flow visual-flow--marketplace"><span>CHATS</span><i aria-hidden="true"></i><span>DISCOVERY</span><i aria-hidden="true"></i><span>AI ORDER</span><i aria-hidden="true"></i><span>WALLET + FULFILMENT</span></div>',
-  orderdesk: '<div class="visual-flow visual-flow--orderdesk"><span>DISCOVER</span><span>SERVER QUOTE</span><span>DEMO WALLET</span><span>TRACK ORDER</span></div>',
   heartanchor: '<div class="visual-network"><span>REQUEST</span><i aria-hidden="true"></i><span>DONOR</span><i aria-hidden="true"></i><span>VOLUNTEER</span></div>',
   campusflow: '<div class="visual-queue"><span><i>01</i> PRIORITIZE</span><span><i>02</i> ASSIGN</span><span><i>03</i> TRACK STATUS</span><span><i>04</i> REPORT</span></div>',
   goreloaded: '<div class="visual-transform"><span>TEXT</span><b aria-hidden="true">&rarr;</b><span>RULES</span><b aria-hidden="true">&rarr;</b><span>OUTPUT</span></div>',
