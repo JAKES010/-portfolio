@@ -30,6 +30,7 @@ export const projects = [
     statusNote: 'In development. Funds and payments are simulated; real WhatsApp integration and full feature parity are not implemented. Some encryption security capabilities remain incomplete.',
     technologies: ['Next.js', 'React', 'TypeScript', 'SQLite', 'OpenPGP.js', 'Playwright'],
     repository: 'https://github.com/Elaigwu-Ruth/-MarketMate-AI',
+    demo: 'https://marketmate-ai-bmr9.onrender.com/',
     verified: true
   },
   {
