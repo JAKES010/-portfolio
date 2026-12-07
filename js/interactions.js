@@ -1,4 +1,24 @@
 export function initInteractions() {
+  const themeToggle = document.querySelector('[data-theme-toggle]');
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  function updateTheme(theme) {
+    const isLight = theme === 'light';
+    document.documentElement.dataset.theme = theme;
+    themeToggle.setAttribute('aria-pressed', String(isLight));
+    themeToggle.title = `Switch to ${isLight ? 'night' : 'day'} theme`;
+    themeColor.content = isLight ? '#f4f6f2' : '#090d14';
+  }
+  updateTheme(document.documentElement.dataset.theme === 'light' ? 'light' : 'dark');
+  themeToggle.addEventListener('click', () => {
+    const nextTheme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+    updateTheme(nextTheme);
+    try {
+      localStorage.setItem('portfolio-theme', nextTheme);
+    } catch {
+      themeToggle.title = `${themeToggle.title}. This preference could not be saved`;
+    }
+  });
+
   const copyButton = document.querySelector('[data-copy-email]');
   const copyStatus = document.querySelector('.copy-status');
   copyButton.addEventListener('click', async () => {
