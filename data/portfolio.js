@@ -108,6 +108,7 @@ export const projects = [
     statusNote: 'Listings use sample data; the repository does not implement bidding or hiring workflows.',
     technologies: ['Go', 'Fiber', 'Go HTML Templates', 'Tailwind CSS', 'JavaScript'],
     repository: 'https://github.com/JAKES010/GIGFLOW',
+    demo: 'https://gigflow.fly.dev/',
     verified: true
   }
 ];

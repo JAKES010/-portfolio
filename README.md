@@ -20,7 +20,7 @@ Portfolio data lives in `data/portfolio.js`. Add projects only after confirming 
 
 The canonical HTTPS host is set to `https://portfolio-jakes010.vercel.app/`, the portfolio URL listed in Elaigwu's CV. If the production domain changes, update the canonical link, Open Graph URL and Person structured-data URL in `index.html`, plus the sitemap references in `robots.txt` and `sitemap.xml`.
 
-No social preview image is configured yet. Add a publicly accessible preview image and its `og:image`/`twitter:image` metadata before expecting a large-image share card. The existing Twitter metadata uses a summary card without an image.
+A 1200×630 social preview image is configured for Open Graph and Twitter/X share cards.
 
 Technology status labels and journey entries are editable in `data/portfolio.js`. Skill labels distinguish active use, familiarity and current learning based on the supplied CV and portfolio project details.
 
