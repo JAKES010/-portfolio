@@ -1,9 +1,9 @@
 // Edit this file to add verified work and real milestones. Empty entries stay hidden.
 export const technologies = [
-  { category: 'Backend', items: [{ name: 'Go', status: 'actively using' }, { name: 'Python', status: 'actively using' }] },
-  { category: 'Frameworks', items: [{ name: 'Django', status: 'currently learning' }] },
-  { category: 'Frontend', items: [{ name: 'HTML', status: 'actively using' }, { name: 'CSS', status: 'actively using' }, { name: 'JavaScript', status: 'actively using' }] },
-  { category: 'Tools', items: [{ name: 'Git', status: 'actively using' }, { name: 'GitHub', status: 'actively using' }] }
+  { category: 'Backend', items: [{ name: 'Go', status: 'actively using' }, { name: 'Python', status: 'actively using' }, { name: 'Node.js', status: 'familiar with' }, { name: 'SQLite', status: 'familiar with' }, { name: 'JSON', status: 'familiar with' }, { name: 'HTTP servers', status: 'familiar with' }, { name: 'Webhook handlers', status: 'familiar with' }] },
+  { category: 'Frameworks', items: [{ name: 'Django', status: 'currently learning' }, { name: 'Next.js', status: 'familiar with' }, { name: 'React', status: 'familiar with' }] },
+  { category: 'Frontend', items: [{ name: 'HTML', status: 'actively using' }, { name: 'CSS', status: 'familiar with' }, { name: 'JavaScript', status: 'currently learning' }, { name: 'TypeScript', status: 'familiar with' }] },
+  { category: 'Tools', items: [{ name: 'Git', status: 'actively using' }, { name: 'GitHub', status: 'actively using' }, { name: 'Linux', status: 'familiar with' }, { name: 'VS Code', status: 'familiar with' }, { name: 'Unit, API & browser testing', status: 'actively using' }, { name: 'Debugging', status: 'actively using' }] }
 ];
 
 // Verified against the public repositories. Update status/details as projects change.
@@ -112,5 +112,16 @@ export const projects = [
   }
 ];
 
-// Add education, learning milestones, events or development experience when details are supplied.
-export const journey = [];
+// Confirmed experience and education from Elaigwu's CV. Keep entries editable here.
+export const journey = [
+  {
+    date: 'ONGOING',
+    title: 'Software Engineering Trainee',
+    description: 'Learn2Earn / Talent Nation · Otukpo, Benue State, Nigeria. Project-based training in Python and Go, with practice in problem-solving, debugging and collaborative work using Git and GitHub.'
+  },
+  {
+    date: '2024',
+    title: 'Secondary School',
+    description: 'Livingstone Academy.'
+  }
+];

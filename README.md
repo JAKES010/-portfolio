@@ -18,11 +18,11 @@ Portfolio data lives in `data/portfolio.js`. Add projects only after confirming 
 
 ## Before public launch
 
-The current canonical host is an intentional `example.com` placeholder. Once the production HTTPS domain is known, replace it in `index.html` (canonical link, `og:url`, and Person structured-data `url`), `robots.txt` (Sitemap URL), and `sitemap.xml` (page URL). Keep the same exact origin in every reference.
+The canonical HTTPS host is set to `https://portfolio-jakes010.vercel.app/`, the portfolio URL listed in Elaigwu's CV. If the production domain changes, update the canonical link, Open Graph URL and Person structured-data URL in `index.html`, plus the sitemap references in `robots.txt` and `sitemap.xml`.
 
 No social preview image is configured yet. Add a publicly accessible preview image and its `og:image`/`twitter:image` metadata before expecting a large-image share card. The existing Twitter metadata uses a summary card without an image.
 
-Technology status labels are editable in the same file. The current entries reflect the supplied technology list and are marked as actively used or currently learning; adjust them to match current experience.
+Technology status labels and journey entries are editable in `data/portfolio.js`. Skill labels distinguish active use, familiarity and current learning based on the supplied CV and portfolio project details.
 
 ## Deployment
 
@@ -32,7 +32,7 @@ Push the repository to GitHub, then enable Pages in the repository settings and 
 
 ### Vercel
 
-Import the GitHub repository into Vercel. Select the static site preset (or “Other”), leave the build command empty, and set the output directory to `.`. Add the intended custom domain in project settings, then update the canonical/structured-data URL, Open Graph URL, robots sitemap URL, and sitemap page URL to that exact HTTPS origin.
+Import the GitHub repository into Vercel. Select the static site preset (or “Other”), leave the build command empty, and set the output directory to `.`. The canonical URL currently uses the Vercel domain listed in the CV; if you add a custom domain, update all canonical and sitemap references to that exact HTTPS origin.
 
 ## Structure
 
