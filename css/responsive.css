@@ -20,3 +20,4 @@
 @media(max-width:700px){.hero-art{right:0;bottom:40px;width:240px;height:300px;transform:scale(.7);transform-origin:right bottom;opacity:.9}.art-coordinate{display:none}.art-caption{bottom:0}}
 @media(max-width:380px){.hero-art{right:0;bottom:36px;width:220px;height:300px;transform:scale(.62);opacity:.85}}
 @media(min-width:701px) and (max-width:1100px){.hero-art{transform:translateX(8px) scale(.68)}.hero-art .orbit-one{width:285px;height:186px}.hero-art .orbit-two{width:330px;height:217px}}
+@media(max-width:700px){.cv-download{align-items:flex-start;flex-direction:column;gap:12px}.cv-download .button{min-height:44px}}
